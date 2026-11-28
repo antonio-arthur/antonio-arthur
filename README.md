@@ -47,7 +47,3 @@ Também venho desenvolvendo e mantendo pipelines de dados, com processamento e o
 
 ---
 
-## 📫 Contato
-
-- LinkedIn: 
-- GitHub: [github.com/antonio-arthur](https://github.com/antonio-arthur)
